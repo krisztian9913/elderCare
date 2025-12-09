@@ -1,0 +1,22 @@
+{
+    "files.associations": {
+        "nrf_modem.h": "c",
+        "nrf_modem_lib.h": "c",
+        "nrf_modem_at.h": "c",
+        "pwm.h": "c",
+        "gpio.h": "c",
+        "hw_id.h": "c",
+        "array": "c",
+        "memory": "c",
+        "functional": "c",
+        "tuple": "c",
+        "utility": "c",
+        "bmi270.h": "c",
+        "stdint.h": "c",
+        "bmi270_config_file.h": "c",
+        "stdbool.h": "c"
+    },
+    "nrf-connect.debugging.bindings": {
+        "${workspaceFolder}/build/ElderCareClock_2": "Launch ElderCareClock_2"
+    }
+}

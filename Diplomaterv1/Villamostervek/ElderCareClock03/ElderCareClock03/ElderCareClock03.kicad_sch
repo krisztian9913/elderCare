@@ -1,0 +1,140 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "8f84d427-2d90-4e3f-8210-0534efc5330b")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 53.975 37.465)
+		(size 29.21 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "26eec90e-5726-4f02-8ac5-45e2c1af9364")
+		(property "Sheetname" "nRF9151"
+			(at 53.975 36.7534 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "nRF9151.kicad_sch"
+			(at 53.975 58.3696 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ElderCareClock03"
+				(path "/8f84d427-2d90-4e3f-8210-0534efc5330b"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 54.61 69.85)
+		(size 27.94 19.685)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "5adc6448-a6a1-4930-ae30-f0ed9620e156")
+		(property "Sheetname" "Sensor and Interface"
+			(at 54.61 69.1384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sensor_and_interface.kicad_sch"
+			(at 54.61 90.1196 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ElderCareClock03"
+				(path "/8f84d427-2d90-4e3f-8210-0534efc5330b"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 97.79 38.1)
+		(size 23.495 19.685)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "679f59bb-4c53-41f0-bd64-a60237d4cbc6")
+		(property "Sheetname" "Power"
+			(at 97.79 37.3884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 97.79 58.3696 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ElderCareClock03"
+				(path "/8f84d427-2d90-4e3f-8210-0534efc5330b"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

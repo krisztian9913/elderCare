@@ -1,0 +1,8 @@
+board:
+  name: eldercareclock002
+  full_name: ElderCareClock002
+  vendor: nordic
+  socs:
+  - name: nrf9151
+    variants:
+    - name: 'ns'

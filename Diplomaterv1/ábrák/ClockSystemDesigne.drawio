@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.6">
+  <diagram name="1 oldal" id="AGNlyOA1s8cxszA-P-HI">
+    <mxGraphModel dx="815" dy="425" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="8ga1MMKvxvAmlV827O-d-6" edge="1" parent="1" source="8ga1MMKvxvAmlV827O-d-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=classic;startFill=1;" target="8ga1MMKvxvAmlV827O-d-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8ga1MMKvxvAmlV827O-d-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1" value="Idős felügyelő óra" vertex="1">
+          <mxGeometry height="76" width="130" x="140" y="364" as="geometry" />
+        </mxCell>
+        <mxCell id="8ga1MMKvxvAmlV827O-d-5" edge="1" parent="1" source="8ga1MMKvxvAmlV827O-d-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=classic;startFill=1;" target="8ga1MMKvxvAmlV827O-d-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8ga1MMKvxvAmlV827O-d-7" edge="1" parent="1" source="8ga1MMKvxvAmlV827O-d-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;startArrow=classic;startFill=1;" target="8ga1MMKvxvAmlV827O-d-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8ga1MMKvxvAmlV827O-d-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" value="MQTT Broker" vertex="1">
+          <mxGeometry height="80" width="80" x="360" y="362" as="geometry" />
+        </mxCell>
+        <mxCell id="8ga1MMKvxvAmlV827O-d-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1" value="Adat gyűjtő" vertex="1">
+          <mxGeometry height="76" width="130" x="540" y="364" as="geometry" />
+        </mxCell>
+        <mxCell id="8ga1MMKvxvAmlV827O-d-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1" value="Felhasználói program" vertex="1">
+          <mxGeometry height="76" width="130" x="335" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="8ga1MMKvxvAmlV827O-d-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Az aktuális mérési eredmények megjelenítése.&amp;nbsp;&lt;div&gt;Az előző mérséi eredmények megjelenítése, statisztikai datok megjelenítése. Az óra konfigurálása&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="470" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="8ga1MMKvxvAmlV827O-d-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="A kpaott adatok elmentése. A felhasználói felület kiszolgálása. Esemény esetén jelzés küldése a felhsználó felé" vertex="1">
+          <mxGeometry height="60" width="180" x="550" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="8ga1MMKvxvAmlV827O-d-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="HiveMQ" vertex="1">
+          <mxGeometry height="30" width="60" x="370" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="8ga1MMKvxvAmlV827O-d-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Gyorsulás szenzor mér és ébreszti a mikrovezérlőt. Esés érzékelése esetén üzenet küldés az adat gyűjtő felé." vertex="1">
+          <mxGeometry height="70" width="160" x="130" y="280" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

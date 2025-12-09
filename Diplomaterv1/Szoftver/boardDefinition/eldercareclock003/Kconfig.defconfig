@@ -1,0 +1,34 @@
+# ElderCareClock003 NRF9151 board configuration
+
+# Copyright (c) 2023 Nordic Semiconductor ASA
+# SPDX-License-Identifier: Apache-2.0
+#
+
+rsource "Kconfig.defconfig.eldercareclock003"
+
+config HW_STACK_PROTECTION
+	default ARCH_HAS_STACK_PROTECTION
+
+if BOARD_ELDERCARECLOCK003_NRF9151 || BOARD_ELDERCARECLOCK003_NRF9151_NS
+
+config BOARD_ELDERCARECLOCK003
+	select USE_DT_CODE_PARTITION if BOARD_ELDERCARECLOCK003_NRF9151_NS
+
+#config BT_HCI_VS
+#	default y if BT
+
+#config BT_WAIT_NOP
+#	default BT && $(dt_nodelabel_enabled,nrf5340_reset)
+
+#config I2C
+#	default $(dt_compat_on_bus,$(DT_COMPAT_NXP_PCAL6408A),i2c)
+
+# For on-board regulators
+config REGULATOR
+	default y
+
+	# GPIO hogs must be initialized after nPM1300 (GPIO_NPM13XX_INIT_PRIORITY)
+config GPIO_HOGS_INIT_PRIORITY
+	default 86
+
+endif # BOARD_ELDERCARECLOCK003_NRF9151 || BOARD_ELDERCARECLOCK003_NRF9151_NS

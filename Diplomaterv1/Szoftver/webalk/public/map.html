@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="res/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <title>Map</title>
+</head>
+<body>
+    <header>
+        <h1 class="mapTitle">Map</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Kezdőlap</a></li>
+            <li><a href="statistic.html">Statisztika</a></li>
+            <li><a href="settings.html">Beállítások</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        
+
+        <div class="map-layout">
+
+            <div id="map""></div>
+
+            <aside>
+                <h3>További adatok</h3>
+                <table >
+                    <tbody>
+                        <tr>
+                            <td>Cím</td>
+                            <td class="address">cím</td>
+                        </tr>
+                        <tr>
+                            <td>Utolsó mérés időpontja</td>
+                            <td class="date">időpont</td>
+                        </tr>
+                        <tr>
+                            <td>Lépés szám</td>
+                            <td class="stepNumber">1500</td>
+                        </tr>
+                        <tr>
+                            <td>Esés észlelve</td>
+                            <td class="fallDetected">Nem</td>
+                        </tr>
+                        <tr>
+                            <td>Pánik gomb megnyomva</td>
+                            <td class="buttonPushed">Nem</td>
+                        </tr>
+                        <tr>
+                            <td>Akkumulátor feszültség</td>
+                            <td class="batteryVoltage">4.1V</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </aside>
+        </div>
+       
+
+    </main>
+
+    
+    
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="res/map.js"></script>
+    
+</body>
+</html>

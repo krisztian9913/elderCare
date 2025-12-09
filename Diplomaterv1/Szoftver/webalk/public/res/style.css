@@ -1,0 +1,301 @@
+body
+{
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    color:#111;
+}
+
+header
+{
+    padding-left: 24px;
+}
+
+header h1
+{
+    color: hsl(0, 0%, 20%);
+    text-align: center;
+}
+
+main
+{
+    padding: 32px;
+}
+
+.card
+{
+    width:100%;
+    height: 100%;
+    max-width: 320px;
+    border: 2px solid #14213d;
+    border-radius: 18px;
+    padding: 12px 14px 14px;
+    background: hsl(223, 11%, 85%);
+    transition: 0.5s;
+    /*perspective: 1000px;*/
+}
+
+.card:hover
+{
+    background-color: hsl(223, 11%, 80%);
+    box-shadow: 0 15px 25px -10px #000;
+    transform: scale(1.1);
+}
+
+.card-settings
+{
+    width:100%;
+    height: 100%;
+    max-width: 320px;
+    border: 2px solid #14213d;
+    border-radius: 18px;
+    padding: 12px 14px 14px;
+    background: hsl(223, 11%, 85%);
+    transition: 0.5s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /*perspective: 1000px;*/
+}
+
+.card-settings:hover
+{
+    box-shadow: 0 15px 25px -10px #000;
+    background-color: hsl(223, 11%, 80%);
+    transform: scale(1.1);
+}
+
+.card-top
+{
+    display: grid;
+    grid-template-columns: 28px 1fr 28px;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.title
+{
+    text-align: center;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.status-icon
+{
+    width: 22px;
+    height: 22px;
+    opacity: 0.85;
+    justify-self: center;
+    transition: 0.5s;
+}
+
+.row
+{
+    display: grid;
+    grid-template-columns: 28px 90px 1fr;
+    align-items: center;
+    gap: 20px;
+    padding: 8px 2px;
+}
+
+.icon
+{
+    width: 22px;
+    height: 22px;
+    opacity: .9;
+    justify-self: center;
+}
+
+.card-settings .icon
+{
+    width: 128px;
+    height: 128px;
+    opacity: 0.6;
+    justify-self: center;
+}
+
+.label
+{
+    font-weight: 800;
+}
+
+.value
+{
+    color: #666;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+main ul
+{
+    list-style: none;
+    display: grid;
+    padding: 0;
+    margin: 0;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-auto-rows: 150px;
+    gap: 32px;
+    
+}
+
+#mapSettings
+{
+    height: 500px;
+    width: 500px;
+    margin: 32px;
+    border: 2px solid #000;
+    border-radius: 15px;
+    box-shadow: 10px 10px 5px hsl(0, 0%, 60%);
+}
+
+#map
+{
+    height: 650px;
+    width: 1500px;
+    border: 2px solid #000;
+    border-radius: 15px;
+    box-shadow: 10px 10px 5px hsl(0, 0%, 60%);
+}
+
+button
+{
+    width: 100px;
+    height: 40px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+button:hover
+{
+    background-color: rgba(120, 45, 35, 0.4);
+}
+
+.map-layout
+{
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+aside
+{
+    margin-left: 0;
+    min-width: 240px;
+    max-width: 480px;
+
+    background-color: hsl(223, 11%, 83%);
+    border-radius: 15px;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+aside h3
+{
+    text-align: center;
+    border-bottom: 2px solid rgba(0, 0, 0, .2);
+}
+
+table
+{
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 24px;
+    color: hsl(223, 11%, 15%);
+}
+
+td
+{
+    padding: 4px 12px;
+    vertical-align: top;
+    white-space: nowrap;
+}
+
+nav
+{
+    background-color: #5c677d; /*Deep Sea Blue*/
+}
+
+nav ul
+{
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav a
+{
+    color: rgba(255, 255, 255, .75);
+    padding: 8px 32px;
+    display: block;
+    text-transform: uppercase;
+    font-size: 90%;
+    transition: 0.3s;
+}
+
+nav a:hover
+{
+    background-color: rgba(0, 0, 0, .2);
+    color: #fff;
+    margin: 0 auto;
+}
+
+form
+{
+    align-items: center;
+    justify-content: center;
+}
+
+
+@media screen and (max-width: 1600px)
+{
+    
+    #mapSettings
+    {
+        height: 300px;
+        width: 300px;
+    }
+
+    #map
+    {
+        height: 550px;
+        width: 1100px;
+    }
+
+    
+}
+
+@media screen and (max-width: 1200px)
+{
+    main ul
+    {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+    }
+}
+
+@media screen and (max-width: 700px)
+{
+    main ul
+    {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    main
+    {
+        padding: 0;
+    }
+
+    header
+    {
+        padding: 0;
+    }
+}
+
+

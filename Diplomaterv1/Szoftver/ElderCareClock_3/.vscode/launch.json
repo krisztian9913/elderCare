@@ -1,0 +1,13 @@
+
+{
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"type": "nrf-connect",
+			"request": "launch",
+			"name": "Launch ElderCareClock_2",
+			"config": "${workspaceFolder}/build/ElderCareClock_2",
+			"runToEntryPoint": "main"
+		}
+	]
+}

@@ -1,0 +1,84 @@
+/*
+ * Copyright (c) 2024 Nordic Semiconductor
+ * SPDX-License-Identifier: LicenseRef-Nordic-5-Clause
+ */
+
+#include <zephyr/dt-bindings/regulator/npm13xx.h>
+
+&i2c2 {
+	compatible = "nordic,nrf-twim";
+	status = "okay";
+	clock-frequency = <I2C_BITRATE_STANDARD>;
+
+	pinctrl-0 = <&i2c2_default>;
+	pinctrl-1 = <&i2c2_sleep>;
+	pinctrl-names = "default", "sleep";
+	
+	pmic_main: npm1300@6b {
+		compatible = "nordic,npm1300";
+		status = "okay";
+		pmic-int-pin = <3>;
+		reg = <0x6b>;
+
+		gpios_pmic: npm1300_gpios {
+			compatible = "nordic,npm1300-gpio";
+			status = "okay";
+			gpio-controller;
+			#gpio-cells = <2>;
+			ngpios = <5>;
+			npm13_button: GPIO1 {
+				gpio-hog;
+				gpios = <1 GPIO_ACTIVE_HIGH>;
+			};	
+		};
+
+		regulators {
+			compatible = "nordic,npm1300-regulator";
+			status = "okay";
+			/* Main 3.3 V regulator, enabled by GPIO2 (power switch) */
+			reg_3v3: BUCK2 {
+				regulator-min-microvolt = <3300000>;
+				regulator-max-microvolt = <3300000>;
+				/*enable-gpio-config = <2 GPIO_ACTIVE_HIGH>;*/
+			};
+			/* LDO2 is used as a load switch for sensor power supply */
+			ldsw_sensors: LDO2 {
+				regulator-initial-mode = <NPM13XX_LDSW_MODE_LDSW>;
+				regulator-allowed-modes = <NPM13XX_LDSW_MODE_LDSW>;
+				regulator-boot-on;
+			};
+		};
+
+		npm1300_charger: charger {
+			compatible = "nordic,npm1300-charger";
+			status = "disabled";
+			vbus-limit-microamp = <500000>;
+			/* Battery specs from LiPol LP803448 datasheet (Dwg. nr. FD_3245_70) */
+			term-microvolt = <4200000>;
+			current-microamp = <400000>; /* 0.5C charging current */
+			dischg-limit-microamp = <1000000>; /* Maximum value for PMIC */
+			thermistor-cold-millidegrees = <0>;
+			thermistor-cool-millidegrees = <0>;
+			thermistor-warm-millidegrees = <45000>;
+			thermistor-hot-millidegrees = <45000>;
+			thermistor-ohms = <10000>;
+			thermistor-beta = <3435>;
+			charging-enable;
+		};
+	};
+
+	accelerometer_hp: bmi270@68 {
+		compatible = "bosch,bmi270";
+		status = "disabled";
+		label = "bmi270";
+		reg = <0x68>;
+		irq-gpios = <&gpio0 6 GPIO_ACTIVE_HIGH>;
+	};	
+
+	magnetometer: bmm350@14 {
+		status = "disabled";
+		compatible = "bosch,bmm350";
+		reg = <0x14>;
+	};
+	
+};
